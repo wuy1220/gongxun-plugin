@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "工训题目提取工具",
+  "version": "1.0",
+  "description": "一键提取课件题目并按时间排序",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
